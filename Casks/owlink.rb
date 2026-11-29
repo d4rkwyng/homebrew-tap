@@ -1,6 +1,6 @@
 cask "owlink" do
-  version "0.6.0"
-  sha256 "46c8d6b584cbf28e8f1d3d204d9f67af9597e7b1e02e022bc611edd302771a50"
+  version "0.6.2"
+  sha256 "47d2c900dd9003f496eedb88d7da6c4159c427b2f3060ffa127cc240edf131fd"
 
   url "https://github.com/d4rkwyng/owlink/releases/download/v#{version}/Owlink-#{version}.zip"
   name "Owlink"
