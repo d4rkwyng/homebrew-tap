@@ -1,6 +1,6 @@
 cask "tankard" do
-  version "0.9.7"
-  sha256 "7dc98e2973257745345842aa8257cf4f48787811431464f228c988aa9d23a50c"
+  version "0.9.9"
+  sha256 "60ada6336965dac4c0cb4b87d0f7b6d1954913a8c5774a0877606ad2664464f9"
 
   url "https://github.com/d4rkwyng/tankard/releases/download/v#{version}/Tankard.zip"
   name "Tankard"
