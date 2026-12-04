@@ -7,6 +7,11 @@ cask "owlink" do
   desc "Fast, simple native text editor"
   homepage "https://github.com/d4rkwyng/owlink"
 
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
   depends_on macos: :sonoma
 
   app "Owlink.app"

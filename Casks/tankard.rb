@@ -7,6 +7,11 @@ cask "tankard" do
   desc "Native app for Homebrew, with Intelbrew support"
   homepage "https://github.com/d4rkwyng/tankard"
 
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
   depends_on macos: :sonoma
 
   app "Tankard.app"

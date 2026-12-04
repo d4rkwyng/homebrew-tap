@@ -7,6 +7,11 @@ cask "first-light" do
   desc "Living Apple-1 — the 1976 machine chip-by-chip, with real emulation"
   homepage "https://github.com/d4rkwyng/first-light"
 
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
