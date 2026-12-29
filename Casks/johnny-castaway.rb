@@ -1,6 +1,6 @@
 cask "johnny-castaway" do
-  version "0.2.6"
-  sha256 "71164acc520e63e0a545d4de2774abed693b4e1e187376cee9e089fdbef9ecae"
+  version "0.3.0"
+  sha256 "3f94fa8c1889c297f2fbec4bbaaf8ee9c56e71f17a59f9c27decc499999f1488"
 
   url "https://github.com/d4rkwyng/johnny-castaway-mac/releases/download/v#{version}/JohnnyCastaway-v#{version}.zip"
   name "Johnny Castaway"
@@ -13,8 +13,7 @@ cask "johnny-castaway" do
   end
 
   conflicts_with cask: "johnny-castaway-saver"
-  depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :monterey
 
   app "Johnny Castaway.app"
   screen_saver "JohnnyCastaway.saver"

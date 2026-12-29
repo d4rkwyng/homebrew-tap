@@ -1,6 +1,6 @@
 cask "johnny-castaway-saver" do
-  version "0.2.6"
-  sha256 "cf51c5d8c58fc45c17c04e64544c0dbd1893a23f13e4f6ae677c4819f168183b"
+  version "0.3.0"
+  sha256 "72d42e8cb3d4113db4a00ef60e2750994376f278ac9224ff20a9d6b885f6804b"
 
   url "https://github.com/d4rkwyng/johnny-castaway-mac/releases/download/v#{version}/JohnnyCastaway-saver-v#{version}.zip"
   name "Johnny Castaway Screensaver"
@@ -13,8 +13,7 @@ cask "johnny-castaway-saver" do
   end
 
   conflicts_with cask: "johnny-castaway"
-  depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :monterey
 
   screen_saver "JohnnyCastaway.saver"
 
@@ -30,8 +29,8 @@ cask "johnny-castaway-saver" do
     files for both with one drag & drop:
       brew install --cask d4rkwyng/tap/johnny-castaway
 
-    Otherwise: select it in System Settings → Screen Saver (under
-    "Other"), then use Options… to import the original game's
+    Otherwise: select it in your Mac's Screen Saver settings (under
+    "Other" on macOS 14 and 15), then use Options… to import the original game's
     RESOURCE.MAP / RESOURCE.001 — still copyrighted, not bundled. See:
       https://github.com/d4rkwyng/johnny-castaway-mac#you-must-supply-the-original-game-files
   EOS
