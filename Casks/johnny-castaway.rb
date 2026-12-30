@@ -1,6 +1,6 @@
 cask "johnny-castaway" do
-  version "0.3.0"
-  sha256 "3f94fa8c1889c297f2fbec4bbaaf8ee9c56e71f17a59f9c27decc499999f1488"
+  version "0.4.0"
+  sha256 "e925d838015a1c5c1899138cf9e6e905bead4d165379a4894a0e3d7592cbe924"
 
   url "https://github.com/d4rkwyng/johnny-castaway-mac/releases/download/v#{version}/JohnnyCastaway-v#{version}.zip"
   name "Johnny Castaway"
