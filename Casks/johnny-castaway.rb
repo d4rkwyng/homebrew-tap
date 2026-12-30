@@ -27,10 +27,10 @@ cask "johnny-castaway" do
   ]
 
   caveats <<~EOS
-    Johnny needs the original game's RESOURCE.MAP / RESOURCE.001 files,
-    which are still copyrighted and not bundled. Launch Johnny Castaway.app
-    once — it asks for them on first run and sets up the screensaver too.
-    How to obtain them:
+    Johnny needs your own copy of the original screensaver, which is still
+    copyrighted and not bundled. Its installer, johnnycastaway.exe, will do.
+    Launch Johnny Castaway.app once — it asks for the files on first run and
+    sets up the screensaver too. Which files work:
       https://github.com/d4rkwyng/johnny-castaway-mac#you-must-supply-the-original-game-files
   EOS
 end

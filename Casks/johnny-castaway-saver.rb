@@ -25,13 +25,14 @@ cask "johnny-castaway-saver" do
   caveats <<~EOS
     This cask installs only the screensaver. For the easiest setup,
     install the johnny-castaway cask instead — it bundles the app AND
-    this screensaver, and the app's welcome screen imports the resource
+    this screensaver, and the app's welcome screen imports the game
     files for both with one drag & drop:
       brew install --cask d4rkwyng/tap/johnny-castaway
 
     Otherwise: select it in your Mac's Screen Saver settings (under
-    "Other" on macOS 14 and later), then use Options… to import the original game's
-    RESOURCE.MAP / RESOURCE.001 — still copyrighted, not bundled. See:
+    "Other" on macOS 14 and later), then use Options… to import your own copy
+    of the original screensaver, such as johnnycastaway.exe — still
+    copyrighted, not bundled. See:
       https://github.com/d4rkwyng/johnny-castaway-mac#you-must-supply-the-original-game-files
   EOS
 end
