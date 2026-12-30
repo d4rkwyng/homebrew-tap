@@ -1,6 +1,6 @@
 cask "johnny-castaway-saver" do
-  version "0.3.0"
-  sha256 "72d42e8cb3d4113db4a00ef60e2750994376f278ac9224ff20a9d6b885f6804b"
+  version "0.4.0"
+  sha256 "b0bbce72a8a08d79de01005cf22f6c79d47aa7be306e36e6493da511c1ca1bcd"
 
   url "https://github.com/d4rkwyng/johnny-castaway-mac/releases/download/v#{version}/JohnnyCastaway-saver-v#{version}.zip"
   name "Johnny Castaway Screensaver"
