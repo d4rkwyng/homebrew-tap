@@ -1,6 +1,6 @@
 cask "johnny-castaway" do
-  version "0.4.1"
-  sha256 "8ea5fdedd8fdd426b758c96f7874b2edbd4aeafc198f675086ebde4295ae6825"
+  version "0.4.2"
+  sha256 "94622e1fa9994b6fefac2013d247ffa58ff6da1826484b5fd9b75e1f41137b72"
 
   url "https://github.com/d4rkwyng/johnny-castaway-mac/releases/download/v#{version}/JohnnyCastaway-v#{version}.zip"
   name "Johnny Castaway"
@@ -27,10 +27,10 @@ cask "johnny-castaway" do
   ]
 
   caveats <<~EOS
-    Johnny needs the original game's RESOURCE.MAP / RESOURCE.001 files,
-    which are still copyrighted and not bundled. Launch Johnny Castaway.app
-    once — it asks for them on first run and sets up the screensaver too.
-    How to obtain them:
+    Johnny needs your own copy of the original screensaver, which is still
+    copyrighted and not bundled. Its installer, johnnycastaway.exe, will do.
+    Launch Johnny Castaway.app once — it asks for the files on first run and
+    sets up the screensaver too. Which files work:
       https://github.com/d4rkwyng/johnny-castaway-mac#you-must-supply-the-original-game-files
   EOS
 end
