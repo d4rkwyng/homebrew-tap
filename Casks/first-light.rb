@@ -1,6 +1,6 @@
 cask "first-light" do
-  version "1.0.2"
-  sha256 "d8ac5944e8fb24388e71bae957ba127357837db53f6ad02b18cd717f638ce364"
+  version "1.0.3"
+  sha256 "2398fa0fb0098de3da602889f797477ae05bf4e02339efafab0b87543c9ed53f"
 
   url "https://github.com/d4rkwyng/first-light/releases/download/v#{version}/First-Light-#{version}.zip"
   name "First Light"
